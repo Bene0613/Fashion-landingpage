@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <title>GlamCrib Landing page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Laila:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"><img src="images/gcLogo.png" alt="GlamCrib Logo"></a>
+        <a href="https://play.google.com/store/games?hl=nl" target="_blank" class="downloadBtn">Download our app</a>
+
+    </header>
+
+    <div class="intro">
+        <h1>GlamCrib, your perfect outfit with friends’ help!</h1>
+        <h4>The place where the way people approach clothing is revolutionized by fostering a sense of community through collaborative fashion exploration.</h4>
+        <div class="phonesSection">
+            <img src="images/bubble1.png" alt="" class="bubble bubble1">
+            <img src="images/bubble1.png" alt="" class="bubble bubble2">
+            <img src="images/phones.png" alt="App preview" class="phonephone">
+        </div>
+    </div>
+
+    <div class="downloads">
+        <img src="images/downloads.png" alt="Download on App Store">
+    </div>
+
+    <section class="aboutgc">
+        <h3>ABOUT US</h3>
+        <p>It began with a desire to create a platform for outfit maximization, slowing the pace of fast fashion. Inspired by collaboration and creativity, we developed an app empowering users to discover their wardrobe, connect with fashion-minded individuals, and make confident, conscious fashion choices.</p>
+        <p id="info" style="display: none;">Innovation, inclusivity and sustainability are offered to you. With GlamCrib, you'll find a community-driven space where creativity thrives, connections flourish, and conscious choices are celebrated. Join us on this exciting journey as we redefine fashion for the better!</p>
+        <button id="toggle" onclick="readmoreP()">Read more</button>
+    </section>
+
+    <section class="features">
+        <div class="intro">
+            <h3>Awesome app features</h3>
+            <p>We have crafted an app that not only <span class="pink">enhances</span> your fashion journey but also <span class="teal">fosters</span> meaningful connections and <span class="green">promotes</span> a greener, more sustainable future.
+            </p>
+        </div>
+        <div class="carousel">                     
+            <div class="carouselInside">
+                <div class="box">
+                    <img src="images/slid1.png" alt="icon">
+                    <h4>Digital wardrobe</h4>
+                    <p>Easily upload and categorize your clothing items, from dresses to shoes and accessories.</p>
+                </div>
+                <div class="box">
+                    <img src="images/slid2.png" alt="icon">
+                    <h4>Outfit creation</h4>
+                    <p>Mix and match items from your digital wardrobe to create stunning outfits.</p>
+                </div>
+                <div class="box">
+                    <img src="images/slid3.png" alt="icon">
+                    <h4>Collaborative Styling</h4>
+                    <p>Give access to your friends to your digital wardrobe so they can make outfits for you.</p>
+                </div>
+                <div class="box">
+                    <img src="images/slid4.png" alt="icon">
+                    <h4>Social feed</h4>
+                    <p>Share your fabulous outfits with the GlamCrib community. Post photos of your latest looks to inspire people.</p> 
+                </div>
+            </div>
+            <button class="prev" onclick="moveCarousel(-1)">&#10094;</button>
+            <button class="next" onclick="moveCarousel(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <section class="explanation">
+        <div class="title">
+            <h3>HOW DOES GLAMCRIB WORK?</h3>
+        </div>
+        <div class="howto">
+            <img src="images/logophone.png" alt="big screen with logo" class="bc">
+
+            <div class="timeline">
+                <div class="step">
+                    <div class="dot pink"></div>
+                    <div class="content">
+                        <h4>Upload your clothes</h4>
+                        <p>Simply scan your clothing items or paste the URL from the website of the brand you bought it from to create a comprehensive digital closet.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="dot green"></div>
+                    <div class="content">
+                        <h4>Give access to people</h4>
+                        <p>Share your digital wardrobe with friends and fellow users. Grant them access to explore your collection.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="dot pink"></div>
+                    <div class="content">
+                        <h4>Let them create outfits for you and upload them!</h4>
+                        <p>Receive personalized outfit suggestions and share your favorite looks with the community to inspire others.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="text">
+            <h4>Let's stay in touch!</h4>
+            <p>We would like to send you a nice letter once in a while. No spam.</p>
+        </div>
+        <div class="theForm">
+            <input type="email" name="email" id="email" placeholder="Enter your email...">
+            <button id="submit-btn">Subscribe</button>
+            <p class="error hidden">Please enter an existing email address</p>
+            <p class="done-hidden hidden">Thank you for subscribing!</p>
+        </div>
+        <div class="copyright">© 2024 GlamCrib. All Rights reserved.</div>
+    </footer>
+
+    <script src="glamcrib.js"></script>
+</body>
+</html>
